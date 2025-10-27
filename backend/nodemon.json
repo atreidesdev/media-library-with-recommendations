@@ -1,0 +1,8 @@
+{
+  "restartable": "rs",
+  "ignore": [".git", "node_modules/", "build/"],
+  "execMap": {
+    "ts": "node -r "
+  },
+  "ext": "js,json,ts"
+}
